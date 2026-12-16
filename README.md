@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on md2site, Dhafra Watch, and Dhafra Ask<br>👯 I’m looking to collaborate on hackathons, practical software projects, and IoT prototypes<br>💬 Ask me about Python, C, Git, or Data Structures & Algorithms<br>⚡ Fun fact: I like turning ideas into things that actually work, whether it's a CLI tool in C or an IoT energy monitor
+🔭 I’m currently working on md2site, Dhafra Watch, and Dhafra Ask<br>👯 I’m looking to collaborate on hackathons, practical software projects, and IoT prototypes<br>💬 Ask me about Python, C, Git, or Data Structures & Algorithms<br>⚡ Fun fact: I like turning ideas into things that actually work, whether it's a CLI tool in C.
 
 
 ## 🌐 Socials:
